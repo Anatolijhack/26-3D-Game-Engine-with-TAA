@@ -203,12 +203,31 @@ CPU и GPU работают параллельно: два набора кадр
 
 ## Third-Party Libraries & Credits
 
-CosmoEngine is a custom 3D engine built with C++17 and DirectX 12. The engine's core architecture and major subsystems were implemented specifically for this project.
+CosmoEngine is a custom 3D engine developed in C++17 using DirectX 12.
 
-The project uses the following third-party libraries:
+The engine architecture and core systems were implemented specifically for this project. The following third-party libraries are used for asset loading:
 
 | Library | Purpose |
 |---|---|
-| [stb_image](https://github.com/nothings/stb) | Image loading and decoding for textures |
-| [cgltf](https://github.com/jkuhlmann/cgltf) | Parsing glTF 2.0 and GLB models, including meshes, materials, skeletons and animation data |
+| [stb_image](https://github.com/nothings/stb) | Image decoding and texture loading |
+| [cgltf](https://github.com/jkuhlmann/cgltf) | glTF 2.0 / GLB parsing and asset data extraction |
 
+### Independently Implemented Systems
+
+The following systems were designed and implemented as part of the project:
+
+- DirectX 12 rendering pipeline.
+- PBR, IBL, CSM, SSAO, TAA, HDR and Bloom.
+- Custom Work-Stealing ThreadPool with Chase-Lev deques.
+- Job System, ParallelFor and asynchronous task execution.
+- Parallel physics simulation with Jacobi solver and Spatial Grid.
+- Skeletal animation, GPU skinning and Two-Bone IK.
+- Animation LOD and baked animation cache.
+- Procedural terrain generation and chunk-based culling.
+- Asynchronous resource loading pipeline.
+- CPU/GPU synchronization and Frames in Flight.
+- Frustum culling, instancing and rendering optimizations.
+
+Third-party libraries are used as external dependencies and are not presented as original implementations. All other systems listed above represent the project's own implementations.
+
+All third-party libraries retain their original licenses and copyrights.
