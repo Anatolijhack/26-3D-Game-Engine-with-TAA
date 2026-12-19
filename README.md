@@ -210,21 +210,3 @@ The project uses the following third-party libraries:
 | [stb_image](https://github.com/nothings/stb) | Image loading and decoding for textures |
 | [cgltf](https://github.com/jkuhlmann/cgltf) | Parsing glTF 2.0 and GLB models, including meshes, materials, skeletons and animation data |
 
-### Custom Implementations
-
-The following systems were designed and implemented as part of CosmoEngine:
-
-- DirectX 12 rendering pipeline and GPU resource management.
-- Physically Based Rendering (PBR), Image-Based Lighting (IBL) and Cascaded Shadow Maps (CSM).
-- Screen Space Ambient Occlusion (SSAO), Temporal Anti-Aliasing (TAA), HDR and Bloom.
-- Custom Work-Stealing ThreadPool with Chase-Lev deques and Job System.
-- Parallel physics simulation using a Jacobi solver and Spatial Grid.
-- Skeletal animation, GPU skinning, Two-Bone IK and joint constraints.
-- Animation LOD, baked animation clips and GPU bone matrix caching.
-- Procedural terrain generation with chunk-based rendering and culling.
-- Asynchronous resource loading and CPU/GPU synchronization.
-- Frustum culling, instancing and rendering optimizations.
-
-Third-party libraries are used for specific supporting functionality, while the engine architecture, rendering systems, animation, physics and multithreading implementations are custom-developed.
-
-All third-party components remain subject to their respective licenses.
